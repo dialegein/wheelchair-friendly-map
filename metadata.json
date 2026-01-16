@@ -1,0 +1,7 @@
+{
+  "name": "Wheelchair Friendly Map",
+  "description": "一个移动端优先的应用程序，用于查找、评价和分享无障碍目的地。",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
